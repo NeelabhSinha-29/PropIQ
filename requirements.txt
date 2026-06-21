@@ -1,0 +1,22 @@
+# PropIQ — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Database
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.9      # PostgreSQL driver (for Railway)
+
+# Data processing
+pandas==2.2.3
+numpy==1.26.4
+
+# HTTP requests (HPI download)
+requests==2.32.3
+python-dateutil==2.9.0
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Jupyter (for notebooks only — remove in production)
+jupyter==1.1.1
+ipykernel==6.29.5
+matplotlib==3.9.2
